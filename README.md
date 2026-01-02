@@ -1,11 +1,11 @@
-# Data Analysis Portfolio
+# Capstone Project: Data Analysis and Predictive Modeling
 
-This repository contains data analysis and modeling projects focused on constituent demographics and peer-to-peer donations.
+This repository contains the capstone project focused on constituent demographics and peer-to-peer donation analysis.
 
 ## Project Structure
 
 ```
-portfolio-project/
+capstone-project/
 ├── notebooks/          # Jupyter notebooks for analysis and modeling
 ├── scripts/           # R and Python scripts
 ├── docs/             # Documentation and reports
